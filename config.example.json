@@ -1,0 +1,19 @@
+{
+  "raices": {
+    "NOTES": "C:\\path\\to\\your\\notes",
+    "TERM-1": "C:\\path\\to\\your\\notes\\Term-1"
+  },
+  "carpeta_markdown": "^\\s*markdown[\\s_-]*(ai|ia)\\s*$",
+  "nombre_markdown_nuevo": "Markdown AI",
+  "cola": "pendientes.txt",
+  "profundidad_max": 8,
+  "ignorar": ["~$*", "*.partial", "*.crdownload", "*.tmp"],
+  "informes": "%LOCALAPPDATA%\\pdf2md\\informes",
+  "trabajo": "%LOCALAPPDATA%\\pdf2md\\trabajo",
+  "conversion": {
+    "modelo_visual": "opencode/nemotron-3.5-super-vl-free",
+    "bloques_paginas": 40,
+    "sobrescribir_con_bak": true,
+    "preparar_en_paralelo": 2
+  }
+}

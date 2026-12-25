@@ -1,0 +1,10 @@
+# Recommended optional dependency: speeds up page counting, diagram detection,
+# rendering, and exam answer-key extraction (--clave).
+# Note: PyMuPDF is licensed separately under AGPL-3.0 / commercial dual licensing.
+# Without it, auditing falls back to `pdfinfo` (Poppler).
+pymupdf>=2.0
+
+# Optional for `preparar_local.py` and its synthetic-PDF tests:
+# pdfplumber>=0.11.9
+# reportlab>=4.0
+# Pillow>=10.0

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.bak
+*.bak.md
+*.tmp
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+Thumbs.db
+desktop.ini
+.DS_Store
+config.json
+pendientes.txt
